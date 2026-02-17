@@ -1,0 +1,16 @@
+cd "C:\wamp64\www\SYST16023\midterm"
+ls C:\wamp64\www
+
+cd C:\wamp64\www\SYST16023
+ls
+cd midterm.ps1
+mkdir midterm.ps1
+cd midterm.ps1
+git init
+git status
+git remote add origin https://github.com/talledo123/talledo_repo.git
+git remote -v
+git checkout -b Midterm
+git status
+git add .
+git commit -m "Midterms"
